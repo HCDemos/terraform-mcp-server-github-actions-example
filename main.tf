@@ -11,7 +11,7 @@ resource "azurerm_resource_group" "example" {
   location = "eastus"
 
   tags = {
-    environment = "demo2"
+    environment = "demo3"
     managed_by  = "terraform"
   }
 }
@@ -24,7 +24,7 @@ resource "azurerm_virtual_network" "example" {
   resource_group_name = azurerm_resource_group.example.name
 
   tags = {
-    environment = "demo2"
+    environment = "demo3"
   }
 }
 
@@ -45,7 +45,7 @@ resource "azurerm_storage_account" "example" {
   account_replication_type = "LRS"
 
   tags = {
-    environment = "demo2"
+    environment = "demo3"
   }
 }
 
@@ -83,7 +83,7 @@ resource "azurerm_linux_web_app" "example" {
   }
 
   tags = {
-    environment = "demo2"
+    environment = "demo3"
   }
 }
 
